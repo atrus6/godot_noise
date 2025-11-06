@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://example_noise_scene"]
+
+[ext_resource type="Script" path="res://addons/gpu_noise/examples/noise_example.gd" id="1"]
+
+[node name="NoiseExample" type="Node3D"]
+script = ExtResource("1")
+example_type = "perlin"
+texture_size = 512
+noise_bounds = Vector4(-2, 2, -2, 2)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
